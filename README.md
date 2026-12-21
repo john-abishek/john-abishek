@@ -73,7 +73,7 @@
   <a href="mailto:johnabishekpeter@gmail.com">
     <img src="https://img.shields.io/badge/Email-FFB7C5?style=for-the-badge&logo=gmail&logoColor=4A2030" alt="Email" />
   </a>
-  <a href="https://linkedin.com/in/john-abishek">
+  <a href="https://www.linkedin.com/in/johnabishek/">
     <img src="https://img.shields.io/badge/LinkedIn-D9EEF7?style=for-the-badge&logo=linkedin&logoColor=4A2030" alt="LinkedIn" />
   </a>
   <a href="https://github.com/john-abishek">
